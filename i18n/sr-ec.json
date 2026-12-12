@@ -10,6 +10,6 @@
 	"bs-custommenu-desc": "Омогућава прилагодљиве меније",
 	"bs-custommenu-navbar-button-title": "Проширени мени",
 	"bs-custommenu-navbar-button-aria-label": "Проширени мени",
-	"bs-custommenu-editlink-text": "Уреди мени",
-	"bs-custommenu-editlink-title": "Уређивање менија"
+	"bs-custommenu-editlink-text": "Уреди проширени мени",
+	"bs-custommenu-editlink-title": "Уређивање проширеног менија"
 }
